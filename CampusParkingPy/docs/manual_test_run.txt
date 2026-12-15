@@ -1,0 +1,509 @@
+
+==== Campus Parking Management System ====
+Demo accounts: D1-D3 students, D4 staff driver, A1 admin, S1 security,
+               F1 facilities, I1 IT staff
+
+Sign in with your user ID (or 0 to exit): Welcome, Ahmed Ali (Driver, Student)
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+==== Register a vehicle ====
+Plate number: Issuing country / region: Vehicle type (car, motorbike...):   [OK] Vehicle registered with ID 1
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+==== Register a vehicle ====
+Plate number: Issuing country / region: Vehicle type (car, motorbike...):   [X] This plate and region are already registered
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+==== Apply for a permit ====
+Your vehicles:
+  #1  ABC-123 (Egypt)
+Zones allowed for Student:
+  Z1  Zone A (Main gate)
+  Z3  Zone C (Library)
+Terms:
+  T1  Fall 2026
+Vehicle #: Zone ID: Term ID:   [OK] Request #1 is Pending review
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+Sign in with your user ID (or 0 to exit): Welcome, Sara Hassan (Driver, Student)
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+==== Register a vehicle ====
+Plate number: Issuing country / region: Vehicle type (car, motorbike...):   [OK] Vehicle registered with ID 2
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+==== Apply for a permit ====
+Your vehicles:
+  #2  DEF-456 (Egypt)
+Zones allowed for Student:
+  Z1  Zone A (Main gate)
+  Z3  Zone C (Library)
+Terms:
+  T1  Fall 2026
+Vehicle #: Zone ID: Term ID:   [OK] Request #2 is Pending review
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+Sign in with your user ID (or 0 to exit): Welcome, Omar Nabil (Driver, Student)
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+==== Register a vehicle ====
+Plate number: Issuing country / region: Vehicle type (car, motorbike...):   [OK] Vehicle registered with ID 3
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+==== Apply for a permit ====
+Your vehicles:
+  #3  GHI-789 (Egypt)
+Zones allowed for Student:
+  Z1  Zone A (Main gate)
+  Z3  Zone C (Library)
+Terms:
+  T1  Fall 2026
+Vehicle #: Zone ID: Term ID:   [OK] Limit reached: request #3 is Waitlisted, position 1
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+==== My permit requests ====
+  Request #3  zone Z1  Waitlisted  position 1
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+Sign in with your user ID (or 0 to exit): Welcome, Karim Fawzy (Administrator, Staff)
+
+==== Administrator menu ====
+  1) Review pending permit requests
+  2) Permit settings (terms and limits)
+  3) Review visitor requests
+  4) Fines and payments
+  5) Parking information
+  0) Back / Sign out
+Choose: 
+==== Pending permit requests ====
+  #1  driver D1  zone Z1  -> Eligible: Student in Zone A (Main gate), approved 0 of limit 2
+  #2  driver D2  zone Z1  -> Eligible: Student in Zone A (Main gate), approved 0 of limit 2
+Request # to decide (0 to skip): Approve? (y/n):   [OK] Request approved, permit #1 issued
+
+==== Administrator menu ====
+  1) Review pending permit requests
+  2) Permit settings (terms and limits)
+  3) Review visitor requests
+  4) Fines and payments
+  5) Parking information
+  0) Back / Sign out
+Choose: 
+==== Pending permit requests ====
+  #2  driver D2  zone Z1  -> Eligible: Student in Zone A (Main gate), approved 1 of limit 2
+Request # to decide (0 to skip): Approve? (y/n):   [OK] Request approved, permit #2 issued
+
+==== Administrator menu ====
+  1) Review pending permit requests
+  2) Permit settings (terms and limits)
+  3) Review visitor requests
+  4) Fines and payments
+  5) Parking information
+  0) Back / Sign out
+Choose: 
+Sign in with your user ID (or 0 to exit): Welcome, Ahmed Ali (Driver, Student)
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+==== My permits ====
+  Term permit #1 | zone Z1 | ABC-123 (Egypt) | 2026-09-01 00:00 to 2027-01-31 00:00  [Valid]
+Do you want to cancel one of them? (y/n): Permit #: Are you sure? This can't be undone (y/n):   [OK] Permit #1 cancelled
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+Sign in with your user ID (or 0 to exit): Welcome, Omar Nabil (Driver, Student)
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+==== My permit requests ====
+  Request #3  zone Z1  Pending
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+Sign in with your user ID (or 0 to exit): Welcome, Youssef Samir (ITStaff, Staff)
+
+==== IT staff menu ====
+  1) View error records
+  2) Send an occupancy count (simulate occupancy service)
+  0) Back / Sign out
+Choose: 
+==== Occupancy service (simulation) ====
+Zone ID: Occupied spaces:   [OK] Occupancy updated
+
+==== IT staff menu ====
+  1) View error records
+  2) Send an occupancy count (simulate occupancy service)
+  0) Back / Sign out
+Choose: 
+Sign in with your user ID (or 0 to exit): Welcome, Nour Tarek (FacilitiesStaff, Staff)
+
+==== Facilities menu ====
+  1) Schedule a zone closure
+  2) Parking information
+  0) Back / Sign out
+Choose: 
+==== Schedule a zone closure ====
+Zone ID: Reason: Start (YYYY-MM-DD HH:MM): End   (YYYY-MM-DD HH:MM):   [OK] Closure #1 scheduled
+
+==== Facilities menu ====
+  1) Schedule a zone closure
+  2) Parking information
+  0) Back / Sign out
+Choose: 
+Sign in with your user ID (or 0 to exit): Welcome, Sara Hassan (Driver, Student)
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+==== Parking information  (now: 2026-12-15 17:50:18) ====
+  Z1  Zone A (Main gate): 40 spaces available (updated 2026-12-15 17:50:18)
+  Z2  Zone B (Staff): Unavailable
+  Z3  Zone C (Library): Closed (Resurfacing), reopens at 2027-01-10 00:00
+      Other open zones for you:
+        - Z1 Zone A (Main gate)
+      (you still need a valid permit for the zone you enter)
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+Sign in with your user ID (or 0 to exit): Welcome, Hany Saeed (SecurityOfficer, Staff)
+
+==== Security menu ====
+  1) Record a violation
+  2) Gate entry check
+  3) Parking information
+  0) Back / Sign out
+Choose: 
+==== Gate entry check ====
+Gate of which zone (Z1 / Z2 / Z3): Permit #: Plate: Region: Simulate a connection failure? (y/n):   [OK] Entry approved, barrier opens
+
+==== Security menu ====
+  1) Record a violation
+  2) Gate entry check
+  3) Parking information
+  0) Back / Sign out
+Choose: 
+==== Gate entry check ====
+Gate of which zone (Z1 / Z2 / Z3): Permit #: Plate: Region: Simulate a connection failure? (y/n):   [X] Check failed: barrier stays closed, security officer notified
+
+==== Security menu ====
+  1) Record a violation
+  2) Gate entry check
+  3) Parking information
+  0) Back / Sign out
+Choose: 
+==== Record a violation ====
+  R01 = 300 EGP
+  R02 = 200 EGP
+  R03 = 150 EGP
+Plate: Region: Rule code: Location: Incident time (YYYY-MM-DD HH:MM): Evidence reference (photo no.):   [OK] Violation #1 recorded, fine of 200 EGP is Unpaid
+
+==== Security menu ====
+  1) Record a violation
+  2) Gate entry check
+  3) Parking information
+  0) Back / Sign out
+Choose: 
+Sign in with your user ID (or 0 to exit): Welcome, Youssef Samir (ITStaff, Staff)
+
+==== IT staff menu ====
+  1) View error records
+  2) Send an occupancy count (simulate occupancy service)
+  0) Back / Sign out
+Choose: 
+==== Error records ====
+  2026-12-15 17:50:18  ParkingSystem (from gate G-Z1)  Entry check timed out, no answer
+
+==== IT staff menu ====
+  1) View error records
+  2) Send an occupancy count (simulate occupancy service)
+  0) Back / Sign out
+Choose: 
+Sign in with your user ID (or 0 to exit): Welcome, Karim Fawzy (Administrator, Staff)
+
+==== Administrator menu ====
+  1) Review pending permit requests
+  2) Permit settings (terms and limits)
+  3) Review visitor requests
+  4) Fines and payments
+  5) Parking information
+  0) Back / Sign out
+Choose: 
+==== Fines ====
+  Fine #1  200 EGP  Unpaid
+Fine # to mark as Paid (0 to skip): External payment reference:   [OK] Fine marked as Paid
+
+==== Administrator menu ====
+  1) Review pending permit requests
+  2) Permit settings (terms and limits)
+  3) Review visitor requests
+  4) Fines and payments
+  5) Parking information
+  0) Back / Sign out
+Choose: 
+Sign in with your user ID (or 0 to exit): Welcome, Ahmed Ali (Driver, Student)
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+==== My fines ====
+  Fine #1  200 EGP  Paid
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+Sign in with your user ID (or 0 to exit): Welcome, Dr. Mona Adel (Driver, Staff)
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+==== Request a visitor permit ====
+Visitor name: Visitor plate: Plate country / region: Zone ID: Visit start (YYYY-MM-DD HH:MM): Visit end   (YYYY-MM-DD HH:MM):   [OK] Visitor request #1 is Pending review
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+Sign in with your user ID (or 0 to exit): Welcome, Karim Fawzy (Administrator, Staff)
+
+==== Administrator menu ====
+  1) Review pending permit requests
+  2) Permit settings (terms and limits)
+  3) Review visitor requests
+  4) Fines and payments
+  5) Parking information
+  0) Back / Sign out
+Choose: 
+==== Visitor requests ====
+  #1  Laila Mostafa  VIS-900  zone Z2  2026-12-20 09:00 to 2026-12-20 14:00  host D4
+Request # (0 to skip): Approve? (y/n):   [OK] Visitor request approved, temporary permit #3
+
+==== Administrator menu ====
+  1) Review pending permit requests
+  2) Permit settings (terms and limits)
+  3) Review visitor requests
+  4) Fines and payments
+  5) Parking information
+  0) Back / Sign out
+Choose: 
+Sign in with your user ID (or 0 to exit): Welcome, Dr. Mona Adel (Driver, Staff)
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+==== My visitor requests ====
+  #1  Laila Mostafa  zone Z2  Approved
+Request # to get the permit details (0 to skip):   [OK] Hello Laila Mostafa, your parking permit #3 is for zone Z2 from 2026-12-20 09:00 to 2026-12-20 14:00.
+
+==== Driver menu ====
+  1) Register a vehicle
+  2) Apply for a permit
+  3) My requests (status / queue position)
+  4) My permits (cancel)
+  5) Parking information
+  6) Request a visitor permit (host)
+  7) My visitor requests
+  8) My fines
+  0) Back / Sign out
+Choose: 
+Sign in with your user ID (or 0 to exit): Data saved. Goodbye!
